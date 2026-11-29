@@ -1,11 +1,11 @@
 {
-  "version": "0.1.13",
-  "notes": "v0.1.13 靠贴模式修复与面板增强：修复顶部靠贴面板闪烁、从托盘/全局快捷键唤出时的透明蒙版、退出靠贴后窗口尺寸错误（现在回到启动默认 520x440）；移除底部靠贴（与任务栏冲突，难触发），只保留右侧与顶部；面板搜索改为全库 FTS，支持 Alt+1~9 快捷粘贴置顶项，顶部面板新增置顶分组；图片卡改用固定缩略图并可展开查看完整图片，长链接标题自动换行；提高贴靠面板背景不透明度、优化文字层级。",
-  "pub_date": "2026-11-12T15:24:35.702Z",
+  "version": "0.2.0",
+  "notes": "实时同步：改动通过 WebSocket 立刻推到自建服务器，其他设备随即收到",
+  "pub_date": "2026-11-29T15:49:48.480Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSaXpjVERJdXUvMFN3WFdqa29ETENjekpIOXYxd1orZUdIdGxpeUNFV0piUk14ZmovYUdtU3J3ODh3SkVnaGRaampPa2pPVHRqelYwQkVGcnpPVFMydld6dnJzWlpPcWdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0NDk3MDUyCWZpbGU6Q2xpcE5vdGVfMC4xLjEzX3g2NC1zZXR1cC5leGUKRW9kSXVleVpLdzdKUmNYWnV0a0pMZmZyNzNRNXRTdWhOZXpzcXFNN2xMZDBDYjFabmRtemdGaFE0UWxOUmRhVjQwaTU5ako0eDltZ0JPU1hwZDVzQUE9PQo=",
-      "url": "https://00x421.github.io/clipnote-release/ClipNote_0.1.13_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSaXpjVERJdXUvMGVMcWVHbHVkcXExYW9XZ3hUbCsrYlIyTHdiNTVrNkxCNjhMNk9CNERnU0hFOEYzSjJpalZvYWxLUGlxT0gzdGZQc0svYnVNMlUrc0tXMEJ4M1ZKY2dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTY3Mzc5CWZpbGU6Q2xpcE5vdGVfMC4yLjBfeDY0LXNldHVwLmV4ZQpGeklCYnFGSVdoNk91T1l6S2dvb0JpbldaeUJMZU9hd2VYZDIvSi9zNHAwUDdCVXhTeFgrY1dvSm41OTRod2h0WWMxVDNiVjZEenMwZUlDSVlzL3hDdz09Cg==",
+      "url": "https://00x421.github.io/clipnote-release/ClipNote_0.2.0_x64-setup.exe"
     }
   }
 }
