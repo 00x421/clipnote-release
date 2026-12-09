@@ -1,11 +1,11 @@
 {
-  "version": "0.2.0",
-  "notes": "实时同步：改动通过 WebSocket 立刻推到自建服务器，其他设备随即收到",
-  "pub_date": "2026-11-29T15:49:48.480Z",
+  "version": "0.2.1",
+  "notes": "修复：靠贴模式退出后窗口尺寸未复原；托盘显示已停靠窗口时窗口停在屏幕外无法点击；实时同步「测试连接」在已保存密钥时误报失败。",
+  "pub_date": "2026-12-09T07:28:41.032Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSaXpjVERJdXUvMGVMcWVHbHVkcXExYW9XZ3hUbCsrYlIyTHdiNTVrNkxCNjhMNk9CNERnU0hFOEYzSjJpalZvYWxLUGlxT0gzdGZQc0svYnVNMlUrc0tXMEJ4M1ZKY2dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTY3Mzc5CWZpbGU6Q2xpcE5vdGVfMC4yLjBfeDY0LXNldHVwLmV4ZQpGeklCYnFGSVdoNk91T1l6S2dvb0JpbldaeUJMZU9hd2VYZDIvSi9zNHAwUDdCVXhTeFgrY1dvSm41OTRod2h0WWMxVDNiVjZEenMwZUlDSVlzL3hDdz09Cg==",
-      "url": "https://00x421.github.io/clipnote-release/ClipNote_0.2.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSaXpjVERJdXUvMGFJMzhhem1MOUtWZzNuOXJScWZWak1OcUcyelpOK0VDa0FuSjlXZm4yT1FiV0wvcmpyUE9KY1RkTG1ndXZSVGJKTUkyWU5iMUxsVU5NbzBSeGl5bXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODAxMzAwCWZpbGU6Q2xpcE5vdGVfMC4yLjFfeDY0LXNldHVwLmV4ZQpaMmtuTTlKcXpkY0JYT3A0UWN5NlY0dGhlYkttZlpSSzBnVUhKVkpMYXJnWnRkQkpsdlNTdjl0RUNQWnd2Vlh5emcvOUZtRWhMbWpURWdwam9idU1EUT09Cg==",
+      "url": "https://00x421.github.io/clipnote-release/ClipNote_0.2.1_x64-setup.exe"
     }
   }
 }
