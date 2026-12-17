@@ -1,11 +1,11 @@
 {
-  "version": "0.3.0",
-  "notes": "剪记 0.3.0\n\n新增\n· 支持多关键词与连续短语搜索，命中片段高亮；搜索结果可直接按 Enter 粘贴、Ctrl+Enter 仅复制、Shift+Enter 纯文本粘贴。\n· 新增每日本地备份、坚果云加密备份与统一恢复中心；应用内升级、数据库迁移和恢复前自动创建保护备份，详见 docs/backup-recovery.md。\n· 历史列表与快贴按需加载图片缩略图，展开时加载更清晰的预览。\n\n变更\n· 隐藏到托盘或收起快贴约 15 秒后释放预览缓存并请求 WebView2 降低内存占用。\n· 延后加载短语与文件收藏、合并图标请求、暂停不可见设置的轮询，首屏更快。\n· 统一设置页与卡片样式、动效更克制，窄文件卡片操作移至下方。\n· 短语支持 Ctrl+Enter 保存，设置分组支持键盘开合。\n\n修复\n· 修复实时同步开启时，本机容量与过期清理可能向其他设备发送删除指令的问题。\n· 修复重启或更新后侧栏只统计首批 50 条的问题，统计按完整历史计算，筛选后的列表可继续翻页。\n· 备份改为先写临时文件再替换；数据库检查点或附件读取失败时保留原备份。\n· 图片路径读取或解密失败时暂停附件清理；同步图片写入中断时保留原文件。\n· WebDAV 同步不再被单条记录长期卡住；传输超时从 90 秒放宽到 600 秒。\n· 升级前的保护备份改为尽力而为，不再因为备份失败而打不开应用。\n· Windows 加密失败时中止敏感写入；重复复制可把普通记录升级为敏感记录。\n· 恢复 ZIP 和快照前检查 SQLite 完整性，恢复中断后启动时自动回滚。\n· 修复删除标签成功后以错误样式提示的问题；键盘复制粘贴失败不再产生未处理的 Promise 拒绝。",
-  "pub_date": "2026-12-17T06:39:08.130Z",
+  "version": "0.4.0",
+  "notes": "剪记 0.4.0\n\n新增\n· 历史列表支持 Ctrl 点击多选后的批量操作：按选择顺序或复制时间排序、反转，顺序粘贴队列（Alt+V 逐条发送，队列清空后自动释放快捷键），以及合并复制（分隔符支持换行、制表符、空白与自定义文字，可去重；任一条读取失败时不写剪贴板）。\n· 应用、类型、关键词与时间范围筛选可叠加；搜索按置顶、时间和编号分页，主窗口滚动加载，快贴可点加载更多。离开无筛选视图时记住位置，回来按编号定位。\n· 删除的记录 10 秒内可撤销，并可在「最近删除」中查看最近 24 小时的 500 条。\n· 设置新增「存储」分组：查看数据库、图片、备份与缓存占用，压缩数据库日志，清理 WebView2 磁盘缓存，打开对应文件夹。\n\n修复\n· 在搜索结果中复制、粘贴、置顶或编辑标签时，不再把结果清空并退回第一页；刷新静默进行并保留已加载的页数。\n· 顺序粘贴的队列计数、错误提示与删除后的撤销不再随切换标签页或进入快贴而丢失。\n· 撤销删除后保留已翻到的页数；升级前的保护备份不再因缺失的截图被跳过；启动清理遇到备份占用时不再弹提示；清理磁盘缓存被拒绝时报告真实错误。",
+  "pub_date": "2026-12-17T16:48:00.605Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSaXpjVERJdXUvMFZ5OGVVKzVobzJjakRrbzF1Y0tVTndvYk43OG9wYVYzWUJ1b2wzZmRpYzZRVlgzeEpPaVI4cEc5Nmh4ZHRUYitpRmtSVEh1UFFubEQzZ0Jhckp2NHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDg5NTQ1CWZpbGU6Q2xpcE5vdGVfMC4zLjBfeDY0LXNldHVwLmV4ZQpyODNGeHp2bnIydGUzbTNqR2xlbEFvWEZPOGNnaDl1MVFaT2ZFMW5GU1poemlCZnVJbmFzUXJFOVJsaitKeVpnVm5HMVpwTDZtbVlucG5wdmwvdERBZz09Cg==",
-      "url": "https://00x421.github.io/clipnote-release/ClipNote_0.3.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSaXpjVERJdXUvMFgyWDB5aG5PSGhFajZnSGI3eFhMWnY3YzMremV2dlRHUVZ5VWo2NFVxcmlvc3dmMjFuTFVxY2lqSlh5YUZsbTkzbWE5NTZFMlF0cDRtK0U2bUdBOXdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTI2MDc3CWZpbGU6Q2xpcE5vdGVfMC40LjBfeDY0LXNldHVwLmV4ZQpZY2REcHpTS0ZxM0FIeUhvWDNvRUdkbzBac0ErTkRDeVd1dUpKdHNRcVhCTUtodUpYcDhabitFL2h6K2tKMkhQdkg4empCWi9hcHZTTUdpTW0vd2pEdz09Cg==",
+      "url": "https://00x421.github.io/clipnote-release/ClipNote_0.4.0_x64-setup.exe"
     }
   }
 }
