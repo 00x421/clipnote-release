@@ -1,11 +1,11 @@
 {
-  "version": "0.2.1",
-  "notes": "修复：靠贴模式退出后窗口尺寸未复原；托盘显示已停靠窗口时窗口停在屏幕外无法点击；实时同步「测试连接」在已保存密钥时误报失败。",
-  "pub_date": "2026-12-09T07:28:41.032Z",
+  "version": "0.3.0",
+  "notes": "剪记 0.3.0\n\n新增\n· 支持多关键词与连续短语搜索，命中片段高亮；搜索结果可直接按 Enter 粘贴、Ctrl+Enter 仅复制、Shift+Enter 纯文本粘贴。\n· 新增每日本地备份、坚果云加密备份与统一恢复中心；应用内升级、数据库迁移和恢复前自动创建保护备份，详见 docs/backup-recovery.md。\n· 历史列表与快贴按需加载图片缩略图，展开时加载更清晰的预览。\n\n变更\n· 隐藏到托盘或收起快贴约 15 秒后释放预览缓存并请求 WebView2 降低内存占用。\n· 延后加载短语与文件收藏、合并图标请求、暂停不可见设置的轮询，首屏更快。\n· 统一设置页与卡片样式、动效更克制，窄文件卡片操作移至下方。\n· 短语支持 Ctrl+Enter 保存，设置分组支持键盘开合。\n\n修复\n· 修复实时同步开启时，本机容量与过期清理可能向其他设备发送删除指令的问题。\n· 修复重启或更新后侧栏只统计首批 50 条的问题，统计按完整历史计算，筛选后的列表可继续翻页。\n· 备份改为先写临时文件再替换；数据库检查点或附件读取失败时保留原备份。\n· 图片路径读取或解密失败时暂停附件清理；同步图片写入中断时保留原文件。\n· WebDAV 同步不再被单条记录长期卡住；传输超时从 90 秒放宽到 600 秒。\n· 升级前的保护备份改为尽力而为，不再因为备份失败而打不开应用。\n· Windows 加密失败时中止敏感写入；重复复制可把普通记录升级为敏感记录。\n· 恢复 ZIP 和快照前检查 SQLite 完整性，恢复中断后启动时自动回滚。\n· 修复删除标签成功后以错误样式提示的问题；键盘复制粘贴失败不再产生未处理的 Promise 拒绝。",
+  "pub_date": "2026-12-17T06:39:08.130Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSaXpjVERJdXUvMGFJMzhhem1MOUtWZzNuOXJScWZWak1OcUcyelpOK0VDa0FuSjlXZm4yT1FiV0wvcmpyUE9KY1RkTG1ndXZSVGJKTUkyWU5iMUxsVU5NbzBSeGl5bXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODAxMzAwCWZpbGU6Q2xpcE5vdGVfMC4yLjFfeDY0LXNldHVwLmV4ZQpaMmtuTTlKcXpkY0JYT3A0UWN5NlY0dGhlYkttZlpSSzBnVUhKVkpMYXJnWnRkQkpsdlNTdjl0RUNQWnd2Vlh5emcvOUZtRWhMbWpURWdwam9idU1EUT09Cg==",
-      "url": "https://00x421.github.io/clipnote-release/ClipNote_0.2.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSaXpjVERJdXUvMFZ5OGVVKzVobzJjakRrbzF1Y0tVTndvYk43OG9wYVYzWUJ1b2wzZmRpYzZRVlgzeEpPaVI4cEc5Nmh4ZHRUYitpRmtSVEh1UFFubEQzZ0Jhckp2NHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDg5NTQ1CWZpbGU6Q2xpcE5vdGVfMC4zLjBfeDY0LXNldHVwLmV4ZQpyODNGeHp2bnIydGUzbTNqR2xlbEFvWEZPOGNnaDl1MVFaT2ZFMW5GU1poemlCZnVJbmFzUXJFOVJsaitKeVpnVm5HMVpwTDZtbVlucG5wdmwvdERBZz09Cg==",
+      "url": "https://00x421.github.io/clipnote-release/ClipNote_0.3.0_x64-setup.exe"
     }
   }
 }
