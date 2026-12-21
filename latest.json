@@ -1,11 +1,11 @@
 {
-  "version": "0.3.0",
-  "notes": "剪记 0.3.0\n\n新增\n· 支持多关键词与连续短语搜索，命中片段高亮；搜索结果可直接按 Enter 粘贴、Ctrl+Enter 仅复制、Shift+Enter 纯文本粘贴。\n· 新增每日本地备份、坚果云加密备份与统一恢复中心；应用内升级、数据库迁移和恢复前自动创建保护备份，详见 docs/backup-recovery.md。\n· 历史列表与快贴按需加载图片缩略图，展开时加载更清晰的预览。\n\n变更\n· 隐藏到托盘或收起快贴约 15 秒后释放预览缓存并请求 WebView2 降低内存占用。\n· 延后加载短语与文件收藏、合并图标请求、暂停不可见设置的轮询，首屏更快。\n· 统一设置页与卡片样式、动效更克制，窄文件卡片操作移至下方。\n· 短语支持 Ctrl+Enter 保存，设置分组支持键盘开合。\n\n修复\n· 修复实时同步开启时，本机容量与过期清理可能向其他设备发送删除指令的问题。\n· 修复重启或更新后侧栏只统计首批 50 条的问题，统计按完整历史计算，筛选后的列表可继续翻页。\n· 备份改为先写临时文件再替换；数据库检查点或附件读取失败时保留原备份。\n· 图片路径读取或解密失败时暂停附件清理；同步图片写入中断时保留原文件。\n· WebDAV 同步不再被单条记录长期卡住；传输超时从 90 秒放宽到 600 秒。\n· 升级前的保护备份改为尽力而为，不再因为备份失败而打不开应用。\n· Windows 加密失败时中止敏感写入；重复复制可把普通记录升级为敏感记录。\n· 恢复 ZIP 和快照前检查 SQLite 完整性，恢复中断后启动时自动回滚。\n· 修复删除标签成功后以错误样式提示的问题；键盘复制粘贴失败不再产生未处理的 Promise 拒绝。",
-  "pub_date": "2026-12-17T06:39:08.130Z",
+  "version": "0.4.0",
+  "notes": "剪记 0.4.0\n\n新增\n· 顶部快贴可在经典版和分组版之间切换，默认使用经典版。分组版支持按组搜索、预览和粘贴快捷短语，布局选择保存在本机。\n· 图片和文件可从历史及快贴内容区拖到外部应用。拖动收藏的名称或路径可导出文件，拖动图标可调整排序。\n· 选中记录按空格快速预览，左右键翻阅，空格或 Esc 关闭。选中图片按 Ctrl+T 可临时贴到桌面，双击关闭。\n· 主面板和快贴分别在内存中记住搜索条件与阅读位置。快贴粘贴成功后重置，Esc 依次清空关键词和筛选。\n· 主面板手动删除历史后 5 秒内可点击撤销或按 Ctrl+Z，连续删除合并、鼠标悬停暂停计时。本机回收站保留手动删除的普通记录 7 天，支持批量恢复、永久删除和清空，恢复沿用原始时间、标签和置顶状态。\n\n修复\n· 回收站归档与恢复前按当前隐私规则重新判定敏感内容；内容被规则命中时不进入回收站，也不会以明文恢复。\n· 删除记录与清空回收站时正确清理不再被引用的图片附件，收到的远端删除也立即清理；清理过期条目时一并收集图片，启动和下次拖出前清理拖出临时副本。\n· 以绝对路径记录的单个图片文件也能预览、贴图和拖出。\n· 粘贴后隐藏、快贴收起和关闭到托盘都会通知前端清除敏感预览状态与多选。\n· 修复图片查看器在窗口仍加载时再次打开可能丢失请求、分组标签拖动落点错误与拖动后误切换分组、快贴收起为胶囊后从查看器粘贴无效、筛选退出再进入显示旧缓存、列表顶部为分组标题时返回定位到顶部的问题。",
+  "pub_date": "2026-12-21T05:29:30.313Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSaXpjVERJdXUvMFZ5OGVVKzVobzJjakRrbzF1Y0tVTndvYk43OG9wYVYzWUJ1b2wzZmRpYzZRVlgzeEpPaVI4cEc5Nmh4ZHRUYitpRmtSVEh1UFFubEQzZ0Jhckp2NHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDg5NTQ1CWZpbGU6Q2xpcE5vdGVfMC4zLjBfeDY0LXNldHVwLmV4ZQpyODNGeHp2bnIydGUzbTNqR2xlbEFvWEZPOGNnaDl1MVFaT2ZFMW5GU1poemlCZnVJbmFzUXJFOVJsaitKeVpnVm5HMVpwTDZtbVlucG5wdmwvdERBZz09Cg==",
-      "url": "https://00x421.github.io/clipnote-release/ClipNote_0.3.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSaXpjVERJdXUvMGY3cDRscW9hTU5PSUwvY3dMZndmNXNJSXgvcUpDZ2ZMRW56aUdwUTV2UEdVMDRWaSs2dGk1LzJHQlNNbnA2MnNoYkpvR2ZkNHFPcjFQQ0RiS3pqbWcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODMwOTY0CWZpbGU6Q2xpcE5vdGVfMC40LjBfeDY0LXNldHVwLmV4ZQo0K1V2NzY5Y1pubTlCOXFmMUxJWFNWYlJvUmtDSGxuUEYyaEJ0NGlycXBjSW4xejJ4YWpoNVdmQnNhZExBS2RCSDZZeUp4aWNveUQyYS9EYzVGNTNBQT09Cg==",
+      "url": "https://00x421.github.io/clipnote-release/ClipNote_0.4.0_x64-setup.exe"
     }
   }
 }
