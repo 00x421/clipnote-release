@@ -1,11 +1,11 @@
 {
-  "version": "0.4.0",
-  "notes": "剪记 0.4.0\n\n新增\n· 顶部快贴可在经典版和分组版之间切换，默认使用经典版。分组版支持按组搜索、预览和粘贴快捷短语，布局选择保存在本机。\n· 图片和文件可从历史及快贴内容区拖到外部应用。拖动收藏的名称或路径可导出文件，拖动图标可调整排序。\n· 选中记录按空格快速预览，左右键翻阅，空格或 Esc 关闭。选中图片按 Ctrl+T 可临时贴到桌面，双击关闭。\n· 主面板和快贴分别在内存中记住搜索条件与阅读位置。快贴粘贴成功后重置，Esc 依次清空关键词和筛选。\n· 主面板手动删除历史后 5 秒内可点击撤销或按 Ctrl+Z，连续删除合并、鼠标悬停暂停计时。本机回收站保留手动删除的普通记录 7 天，支持批量恢复、永久删除和清空，恢复沿用原始时间、标签和置顶状态。\n\n修复\n· 回收站归档与恢复前按当前隐私规则重新判定敏感内容；内容被规则命中时不进入回收站，也不会以明文恢复。\n· 删除记录与清空回收站时正确清理不再被引用的图片附件，收到的远端删除也立即清理；清理过期条目时一并收集图片，启动和下次拖出前清理拖出临时副本。\n· 以绝对路径记录的单个图片文件也能预览、贴图和拖出。\n· 粘贴后隐藏、快贴收起和关闭到托盘都会通知前端清除敏感预览状态与多选。\n· 修复图片查看器在窗口仍加载时再次打开可能丢失请求、分组标签拖动落点错误与拖动后误切换分组、快贴收起为胶囊后从查看器粘贴无效、筛选退出再进入显示旧缓存、列表顶部为分组标题时返回定位到顶部的问题。\n· 安装包（ClipNote_0.4.0_x64-setup.exe）改用应用图标，不再使用安装器默认图标。",
-  "pub_date": "2026-12-21T05:48:00.781Z",
+  "version": "0.4.1",
+  "notes": "剪记 0.4.1\n\n修复\n· 修复把窗口拖到屏幕顶部贴靠后再进入靠贴模式时，面板尺寸被误记成原窗口位置、退出靠贴后窗口只剩一条 212 px 高横条显示主界面的问题；贴靠状态下进入靠贴不再丢失原窗口尺寸，退出还原也不再逐次放大窗口。\n· 安装包改用应用图标（此前一直为 Tauri 默认图标），并重新生成整套 PNG / ICNS / Microsoft Store 图标资源。",
+  "pub_date": "2026-12-22T04:52:46.722Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSaXpjVERJdXUvMFFnL3hac1VDQzRtVTBVZ0pGb1NNZFBPc2ljRGlQak5UNkpvMnRQd0R2VFVmd21NY0JuL0NxNlZLc2VUK0VDU043c1dOODhuRllsbFNVVXo0OWJYYkE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODMyMDc4CWZpbGU6Q2xpcE5vdGVfMC40LjBfeDY0LXNldHVwLmV4ZQpoZzJCYmg0WU5sYkNOK0Q4UUp0NS84UVRmb2hoU2dib2xGVjJGdGNWc0tieUtOdTJXRmxUa0o2UDBxem5yakNVSWxrT0pMcTludDlKdUZ0NlFLd0ZCQT09Cg==",
-      "url": "https://00x421.github.io/clipnote-release/ClipNote_0.4.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSaXpjVERJdXUvMGJFYVljbWNML3ZOVUVlVXoyS2Jtb2FKclhJL2VTMlhkVk1MTTBDWjFDdnAwMVRnaVhiQ2F2S2c5TFQ2ZmsrK2MzUWdudGtnUzdPblg3bDdrR3EzUVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTE1MTYyCWZpbGU6Q2xpcE5vdGVfMC40LjFfeDY0LXNldHVwLmV4ZQpuc0ZWZHJ6b2VoNkRpM0JlYkZ3QkZtb1BYM1pqVEpPMEw2TVlVM2MwY1RlcTNaRzQ3WW91QUVvbDkxY2lZYnBiaXd3dUFJWHFWYzA1OXg5VkVEaUdCdz09Cg==",
+      "url": "https://00x421.github.io/clipnote-release/ClipNote_0.4.1_x64-setup.exe"
     }
   }
 }
