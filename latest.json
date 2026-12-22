@@ -1,11 +1,11 @@
 {
-  "version": "0.4.1",
-  "notes": "剪记 0.4.1\n\n修复\n· 修复把窗口拖到屏幕顶部贴靠后再进入靠贴模式时，面板尺寸被误记成原窗口位置、退出靠贴后窗口只剩一条 212 px 高横条显示主界面的问题；贴靠状态下进入靠贴不再丢失原窗口尺寸，退出还原也不再逐次放大窗口。\n· 安装包改用应用图标（此前一直为 Tauri 默认图标），并重新生成整套 PNG / ICNS / Microsoft Store 图标资源。",
-  "pub_date": "2026-12-22T04:52:46.722Z",
+  "version": "0.4.2",
+  "notes": "剪记 0.4.2\n\n新增\n· 设置「数据管理」新增存储占用明细：总占用、数据库、附件、备份与快照、其他构成，以及历史、图片附件、回收站、快捷短语、文件收藏、标签、备份、图标缓存与日志、数据库各自的条数与大小；同步队列只读展示。\n· 每类可单独清理：历史按 30 / 90 天前或全部未置顶（置顶保留）、无引用附件、清空回收站（含超 7 天）、清空短语、清空收藏（不动原文件）、未使用标签（内置标签保留）、旧备份（保留最近 3 份或删 7 天前，手动备份不删）、缓存与诊断日志、压缩数据库。清理前自动保存数据库快照。\n\n修复\n· 清理与备份/恢复/迁移互斥，恢复期间不会再跳过快照继续删除；自动过期清理和超上限裁剪在备份/恢复忙时跳过。\n· 清空快捷短语后不再重新预置默认短语；只清分组时界面也会刷新；数据目录迁移完成后自动刷新占用，多次迁移进度状态正确复位。\n· 历史清理确认框按所选范围显示敏感条数；数据目录含单引号时快照不再失败。",
+  "pub_date": "2026-12-22T08:12:53.841Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSaXpjVERJdXUvMGJFYVljbWNML3ZOVUVlVXoyS2Jtb2FKclhJL2VTMlhkVk1MTTBDWjFDdnAwMVRnaVhiQ2F2S2c5TFQ2ZmsrK2MzUWdudGtnUzdPblg3bDdrR3EzUVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTE1MTYyCWZpbGU6Q2xpcE5vdGVfMC40LjFfeDY0LXNldHVwLmV4ZQpuc0ZWZHJ6b2VoNkRpM0JlYkZ3QkZtb1BYM1pqVEpPMEw2TVlVM2MwY1RlcTNaRzQ3WW91QUVvbDkxY2lZYnBiaXd3dUFJWHFWYzA1OXg5VkVEaUdCdz09Cg==",
-      "url": "https://00x421.github.io/clipnote-release/ClipNote_0.4.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSaXpjVERJdXUvMGEzMGlsOSsrYWYvWnhWcWpqN0xJS2h5S1NQSVZMdzlqVHJhYzZham14UFBLZDVzS1NKWnBGMjJUT0NUajZpZUVrT2d6OW1qU3QyR29EQkZkcmdyOWdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTI3MTcyCWZpbGU6Q2xpcE5vdGVfMC40LjJfeDY0LXNldHVwLmV4ZQptSFNnMlZiNi9GZC9pQnZHMERRczdNeVVRNUR4cTZkbDA3dWE1VWF2dW16c0N3aUlKOG9MV2hMODdBd3p0dWg3WE5XSWEvQ1locEJjMGdtRXlCSitCZz09Cg==",
+      "url": "https://00x421.github.io/clipnote-release/ClipNote_0.4.2_x64-setup.exe"
     }
   }
 }
