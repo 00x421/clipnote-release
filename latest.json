@@ -1,11 +1,11 @@
 {
-  "version": "0.4.2",
-  "notes": "剪记 0.4.2\n\n新增\n· 设置「数据管理」新增存储占用明细：总占用、数据库、附件、备份与快照、其他构成，以及历史、图片附件、回收站、快捷短语、文件收藏、标签、备份、图标缓存与日志、数据库各自的条数与大小；同步队列只读展示。\n· 每类可单独清理：历史按 30 / 90 天前或全部未置顶（置顶保留）、无引用附件、清空回收站（含超 7 天）、清空短语、清空收藏（不动原文件）、未使用标签（内置标签保留）、旧备份（保留最近 3 份或删 7 天前，手动备份不删）、缓存与诊断日志、压缩数据库。清理前自动保存数据库快照。\n\n修复\n· 清理与备份/恢复/迁移互斥，恢复期间不会再跳过快照继续删除；自动过期清理和超上限裁剪在备份/恢复忙时跳过。\n· 清空快捷短语后不再重新预置默认短语；只清分组时界面也会刷新；数据目录迁移完成后自动刷新占用，多次迁移进度状态正确复位。\n· 历史清理确认框按所选范围显示敏感条数；数据目录含单引号时快照不再失败。",
-  "pub_date": "2026-12-22T08:12:53.841Z",
+  "version": "0.4.3",
+  "notes": "剪记 ClipNote 0.4.3（首个公开版本）\n\n- 开源：采用 GPL-3.0-or-later 许可，全部第一方源码加入 SPDX 许可头；README 补充界面截图、贡献与构建/发布文档\n- 新增：存储占用明细与逐类清理；分组版顶部快贴、图片查看器、本机回收站、拖拽拖出与空格预览\n- 修复：贴边退出后窗口被压成面板高度；清理 / 恢复 / 数据目录迁移竞态；实时同步每 30 秒断线重连与离线条目漏传\n- 发布：签名安装包、latest.json 更新清单与 SHA256SUMS 由 GitHub Releases 托管",
+  "pub_date": "2026-12-30T09:18:48.306Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSaXpjVERJdXUvMGEzMGlsOSsrYWYvWnhWcWpqN0xJS2h5S1NQSVZMdzlqVHJhYzZham14UFBLZDVzS1NKWnBGMjJUT0NUajZpZUVrT2d6OW1qU3QyR29EQkZkcmdyOWdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTI3MTcyCWZpbGU6Q2xpcE5vdGVfMC40LjJfeDY0LXNldHVwLmV4ZQptSFNnMlZiNi9GZC9pQnZHMERRczdNeVVRNUR4cTZkbDA3dWE1VWF2dW16c0N3aUlKOG9MV2hMODdBd3p0dWg3WE5XSWEvQ1locEJjMGdtRXlCSitCZz09Cg==",
-      "url": "https://00x421.github.io/clipnote-release/ClipNote_0.4.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSaXpjVERJdXUvMFhwRFBrdHF0VVVSaFJJVkkvRXlQTDlQL0dMVWk5TVM5ZmRTRnBRVjI3eGp1OStyRFNuazJVMmhmNnYrS2JlUVZ2N1Arbm4yRXBJcDA4eVUwQzVQSWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjIyMzI4CWZpbGU6Q2xpcE5vdGVfMC40LjNfeDY0LXNldHVwLmV4ZQpIeXBtZnNUS0pyTDkzTVdxZEk5MzZBUHhDT05pRWpITGVjbUI3cTBDMUtTNEhFd092bG83djJyVWFLTnJPNk5hYkdiazk4MU5LSkJuc3NPVVFXdGRDUT09Cg==",
+      "url": "https://github.com/00x421/clipnote/releases/download/v0.4.3/ClipNote_0.4.3_x64-setup.exe"
     }
   }
 }
